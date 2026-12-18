@@ -206,3 +206,16 @@ a.booklink:hover h3{color:var(--gold)}
   .site-foot::after{width:24px;height:21px;inset-inline-end:12px;bottom:20px;opacity:.45}
   .site-foot .mark::before{width:128px;height:50px}
 }
+
+/* ---------- فراشات واضحة في المساحات الفاضية (نفس رسمة 461abfab) ---------- */
+.sec-head{position:relative}
+.hero::after{width:40px;height:36px;opacity:.8}
+.section.alt::after{width:40px;height:36px;opacity:.8}
+.site-foot::after{width:40px;height:36px;opacity:.8}
+#books .sec-head::after{content:"";position:absolute;inset-inline-end:0;top:-34px;width:40px;height:36px;background:var(--butterfly) no-repeat center/contain;opacity:.8;pointer-events:none}
+@media (max-width:600px){
+  .hero::after{width:32px;height:28px;opacity:.8}
+  .section.alt::after{width:32px;height:28px;opacity:.8}
+  .site-foot::after{width:32px;height:28px;opacity:.8}
+  #books .sec-head::after{width:32px;height:28px;top:-28px}
+}
