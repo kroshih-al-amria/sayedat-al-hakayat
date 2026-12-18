@@ -58,6 +58,12 @@
 .vb-frame{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--thumb-bg);
   box-shadow:0 14px 34px rgba(0,0,0,.38),0 0 0 1px rgba(216,180,122,.16)}
 .vb-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vb-play{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:var(--thumb-bg);cursor:pointer;overflow:hidden}
+.vb-play img{width:100%;height:100%;object-fit:cover;display:block;opacity:.94;transition:opacity .25s}
+.vb-play:hover img{opacity:1}
+.vb-icon{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:rgba(216,180,122,.93);box-shadow:0 10px 26px rgba(0,0,0,.45);transition:transform .25s}
+.vb-icon::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-38%,-50%);border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #202A35}
+.vb-play:hover .vb-icon{transform:scale(1.06)}
 .vb-body{min-width:0}
 .vb-badge{display:inline-block;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 13px;
   font-size:.74rem;letter-spacing:.14em;line-height:1.9;margin-bottom:9px}
@@ -133,8 +139,11 @@
     <div class="wrap">
       <div class="sec-head"><h2>الفيديو</h2><span class="rule"></span></div>
       <div class="videoband">
-        <div class="vb-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/e1ltbLRgRbE?rel=0" title="سيدة الحكايات — فيديو القناة" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <div class="vb-frame" id="vbFrame">
+          <button class="vb-play" type="button" aria-label="تشغيل فيديو سيدة الحكايات">
+            <img src="video-cover.jpg" alt="سيدة الحكايات — من قلب المكتبة إلى نافذة الحكايات" width="540" height="954" loading="lazy">
+            <span class="vb-icon" aria-hidden="true"></span>
+          </button>
         </div>
         <div class="vb-body">
           <span class="vb-badge">من القناة</span>
@@ -255,6 +264,14 @@ function set(t){t=t||'navy';if(t!=='navy'){h.setAttribute('data-theme',t)}else{h
 var s=null;try{s=localStorage.getItem(k)}catch(e){}
 if(s&&s!=='navy'){h.setAttribute('data-theme',s)}mark(s||'navy');
 for(var i=0;i<d.length;i++){d[i].addEventListener('click',function(){set(this.getAttribute('data-theme'))})}
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('vbFrame');if(!f)return;
+  f.addEventListener('click',function(){
+    f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/e1ltbLRgRbE?autoplay=1&rel=0" title="سيدة الحكايات — فيديو القناة" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
+  },{once:true});
 })();
 </script>
 </body>
