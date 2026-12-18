@@ -237,3 +237,16 @@ a.booklink:hover h3{color:var(--gold)}
   .filters input{font-size:16px;padding:10px 12px}
   .chip{font-size:.85rem;padding:6px 12px}
 }
+
+/* ---------- ابدئي هنا + نصوص قريبة + التصنيفات ---------- */
+.lead{color:var(--muted);font-size:1rem;line-height:1.9;margin:0 0 22px;max-width:62ch}
+.more-wrap{margin:26px 0 0}
+.related{margin-top:46px;border-top:1px solid var(--line-soft);padding-top:26px}
+.related h2{font-size:1.2rem;color:var(--gold);margin-bottom:18px}
+.catnav{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+.catnav a{color:var(--gold)}
+.sec-head h1{font-size:clamp(1.5rem,3.2vw,2rem)}
+@media (max-width:600px){
+  .related{margin-top:34px;padding-top:20px}
+  .related .cards{grid-template-columns:1fr 1fr}
+}
