@@ -47,6 +47,16 @@
   <section class="section">
     <div class="wrap">
       <div class="sec-head"><h2>كل النصوص</h2><span class="rule"></span></div>
+      <div class="filters">
+        <input id="q" type="search" placeholder="ابحث باسم النص…" aria-label="ابحث باسم النص">
+        <div class="chips" id="chips">
+          <button type="button" class="chip on" data-cat="all">الكل <span>57</span></button>
+          <button type="button" class="chip" data-cat="خاطرة">خاطرة <span>25</span></button>
+          <button type="button" class="chip" data-cat="قصة">قصة <span>20</span></button>
+          <button type="button" class="chip" data-cat="مقال">مقال <span>12</span></button>
+        </div>
+        <p class="noresults" id="nores" hidden>ما فيش نص بالاسم ده.</p>
+      </div>
       <div class="cards">
       <a class="card" href="story/ommy-wa-aby.html">
         <div class="thumb sq"><img src="assets/covers/c-ommy-wa-aby.jpg?v=2" alt="غلاف نص أمي وأبي" loading="lazy"></div>
@@ -280,6 +290,21 @@
     </div>
   </section>
 </main>
+
+<script>
+(function(){
+ var CAT={"amyra-alyasmyn-wzakra-almtr": "قصة", "mdyna-almtabyn": "قصة", "rob-kilo-kamoun": "قصة", "amra-ala-nfqth": "قصة", "hzyma-rwh": "قصة", "ywns-dhka-aaadt-aly-alhyaa": "قصة", "ghyahb-alshr": "قصة", "matjar-al-amniyat": "قصة", "dolab-al-ahlam": "قصة", "leila-wahida": "قصة", "moghamaraty-ila-iskandariya": "قصة", "fy-qlaa-qaytbay-byn-araqa-alhjr": "قصة", "sondouq-al-zikrayat": "قصة", "december": "قصة", "hyn-altqyt-bnfsy": "قصة", "rjl-khas-jda": "قصة", "hdyth-alashya": "قصة", "akhr-mra": "قصة", "qahwat-wada": "قصة", "syda-alhkayat": "قصة", "hal-anta-sanad": "مقال", "la-thkm-ala-alsfha-alawla": "مقال", "alalaqat-kalbywt-wlkl-dar-hkaya-trwa": "مقال", "andma-ytqms-alnfaq-rda-alsdq": "مقال", "aqniat-al-wud": "مقال", "srkha-krama": "مقال", "hyn-ysbh-alhb-amthana": "مقال", "tbyb-alrwh-alkhfy": "مقال", "kwny-ant-jaeztk": "مقال", "ant-alnsym-alzy-yayd-trtyb-alawraq": "مقال", "hkaya-byn-sfhat-alktb": "مقال", "whm-alaman": "مقال"};
+ var cards=[].slice.call(document.querySelectorAll(".cards .card"));
+ function norm(s){return (s||"").replace(/[ً-ْـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/\s+/g," ").trim();}
+ cards.forEach(function(a){var m=(a.getAttribute("href")||"").match(/story\/([a-z0-9-]+)\.html/);a.dataset.cat=m?(CAT[m[1]]||"خاطرة"):"";var h=a.querySelector("h3");a.dataset.t=norm(h?h.textContent:"");});
+ var q=document.getElementById("q"),chips=document.getElementById("chips"),nores=document.getElementById("nores");
+ if(!q||!chips)return;
+ var cur="all";
+ function apply(){var term=norm(q.value),n=0;cards.forEach(function(a){var ok=(cur==="all"||a.dataset.cat===cur)&&(!term||a.dataset.t.indexOf(term)>-1);a.style.display=ok?"":"none";if(ok)n++;});if(nores)nores.hidden=n>0;}
+ q.addEventListener("input",apply);
+ chips.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;[].forEach.call(chips.querySelectorAll(".chip"),function(c){c.classList.remove("on");});b.classList.add("on");cur=b.getAttribute("data-cat");apply();});
+})();
+</script>
 <footer class="site-foot">
   <div class="mark">سيدة الحكايات | شرين عامر</div>
   <p>© ٢٠٢٦ شرين شوقي عامر — جميع الحقوق محفوظة</p>
