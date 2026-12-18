@@ -187,13 +187,13 @@ a.booklink:hover h3{color:var(--gold)}
 .hero{position:relative}
 .hero h1::before{content:"";display:block;width:64px;height:66px;margin:0 0 20px auto;background:url("orn/sprig-gold.png") no-repeat center bottom/contain;opacity:.9}
 .hero-art{position:relative}
-.hero-art::after{content:"";position:absolute;inset-inline-start:-40px;top:-2%;width:34px;height:14px;background:url("orn/fly-line.png") no-repeat center/contain;opacity:.6;pointer-events:none}
+.kicker::after{content:"";display:inline-block;width:26px;height:11px;margin-inline-start:10px;vertical-align:middle;background:url("orn/fly-line.png") no-repeat center/contain;opacity:.6}
 .sec-head h2::after{content:"";display:inline-block;width:20px;height:15px;margin-inline-start:12px;vertical-align:middle;background:url("orn/flower-line.png") no-repeat center/contain;opacity:.9}
 .site-foot{position:relative}
 .site-foot .mark::before{content:"";display:block;width:56px;height:64px;margin:0 auto 12px;background:url("orn/sprig-gold.png") no-repeat center bottom/contain;opacity:.85}
 @media (max-width:600px){
   .hero h1::before{width:52px;height:54px;margin:0 auto 16px}
-  .hero-art::after{inset-inline-start:-8px;top:-4%;width:28px;height:12px;opacity:.55}
+  .kicker::after{width:22px;height:9px;margin-inline-start:8px;opacity:.55}
   .sec-head h2::after{width:17px;height:13px;margin-inline-start:9px}
   .site-foot .mark::before{width:48px;height:54px}
 }
