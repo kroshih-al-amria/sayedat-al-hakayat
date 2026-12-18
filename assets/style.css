@@ -234,6 +234,6 @@ a.booklink:hover h3{color:var(--gold)}
 .noresults{color:var(--muted);font-size:.95rem;margin:0}
 @media (max-width:600px){
   .filters{gap:11px;margin-bottom:20px}
-  .filters input{font-size:.95rem;padding:10px 12px}
+  .filters input{font-size:16px;padding:10px 12px}
   .chip{font-size:.85rem;padding:6px 12px}
 }
