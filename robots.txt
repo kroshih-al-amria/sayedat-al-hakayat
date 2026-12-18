@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kroshih-al-amria.github.io/sayedat-al-hakayat/sitemap.xml
