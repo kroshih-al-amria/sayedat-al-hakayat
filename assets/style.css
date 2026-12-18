@@ -166,3 +166,10 @@ a.book:hover .frame{box-shadow:0 20px 46px rgba(0,0,0,.5),0 0 0 1px var(--line)}
   .booktop{grid-template-columns:1fr;gap:22px}
   .booktop .cover{max-width:230px;margin:0 auto}
 }
+
+/* ---------- inquiry button ---------- */
+a.booklink{display:block;color:inherit}
+a.booklink:hover h3{color:var(--gold)}
+.inquiry{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding:9px 20px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:.92rem;background:rgba(216,180,122,.06);transition:background .2s,border-color .2s,color .2s}
+.inquiry:hover{background:rgba(216,180,122,.14);border-color:var(--gold);color:var(--cream)}
+.inquiry::before{content:"☎";font-size:.95em;line-height:1}
