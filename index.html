@@ -50,6 +50,28 @@
  ]
 }
 </script>
+<style>
+/* ---------- شريط الفيديو ---------- */
+.videoband{display:grid;grid-template-columns:300px 1fr;gap:clamp(16px,3vw,30px);align-items:center;
+  background:linear-gradient(135deg,rgba(216,180,122,.13),rgba(216,180,122,.04));
+  border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2.4vw,20px)}
+.vb-frame{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--thumb-bg);
+  box-shadow:0 14px 34px rgba(0,0,0,.38),0 0 0 1px rgba(216,180,122,.16)}
+.vb-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vb-body{min-width:0}
+.vb-badge{display:inline-block;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 13px;
+  font-size:.74rem;letter-spacing:.14em;line-height:1.9;margin-bottom:9px}
+.vb-body h3{font-size:clamp(1.45rem,3.6vw,2rem);color:var(--gold);margin:0 0 7px}
+.vb-body .lead{margin-bottom:16px}
+.vb-btn{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 18px;font-size:.9rem;
+  color:var(--gold);transition:background .25s,color .25s,border-color .25s}
+.vb-btn:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+@media (max-width:760px){
+  .videoband{grid-template-columns:1fr;gap:16px}
+  .vb-frame{max-width:290px;margin:0 auto;width:100%}
+  .vb-body{text-align:center}
+}
+</style>
 </head>
 <body>
 <header class="site-head">
@@ -121,6 +143,23 @@
       <p class="more-wrap"><a class="more" href="stories.html">كل النصوص ←</a></p>
     </div>
   </section>
+  <section class="section alt" id="video">
+    <div class="wrap">
+      <div class="sec-head"><h2>الفيديو</h2><span class="rule"></span></div>
+      <div class="videoband">
+        <div class="vb-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/e1ltbLRgRbE?rel=0" title="سيدة الحكايات — فيديو القناة" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="vb-body">
+          <span class="vb-badge">من القناة</span>
+          <h3>سيدة الحكايات</h3>
+          <p class="lead">من قلب المكتبة إلى نافذة الحكايات… هنا تبدأ الحكايات.</p>
+          <a class="vb-btn" href="https://www.youtube.com/shorts/e1ltbLRgRbE" target="_blank" rel="noopener">شاهدي الفيديو على يوتيوب ←</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="books">
     <div class="wrap">
       <div class="sec-head"><h2>الكتب</h2><span class="rule"></span></div>
