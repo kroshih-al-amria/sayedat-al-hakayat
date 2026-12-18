@@ -145,3 +145,24 @@ p{margin:0 0 1.15em}
 @media (max-width:380px){
   .cards{grid-template-columns:1fr}
 }
+
+/* ---------- book pages ---------- */
+a.book{display:block;color:inherit}
+a.book:hover h3{color:var(--gold)}
+a.book:hover .frame{box-shadow:0 20px 46px rgba(0,0,0,.5),0 0 0 1px var(--line)}
+.booktop{display:grid;grid-template-columns:minmax(190px,290px) 1fr;gap:38px;align-items:start;margin:6px 0 34px}
+.booktop .cover{margin:0;box-shadow:0 22px 55px rgba(0,0,0,.5),0 0 0 1px rgba(216,180,122,.2)}
+.booktop h1{margin-bottom:10px}
+.bsub{color:var(--gold);font-size:.95rem;letter-spacing:.04em;margin:0 0 10px}
+.bmeta{color:var(--muted);font-size:.9rem;line-height:1.85;margin:0 0 14px}
+.blead{color:#ded5c6;font-size:1.08rem;line-height:2;margin:14px 0 0}
+.bookpage h2{font-size:1.3rem;margin:0 0 14px;color:var(--gold)}
+.bookbody{font-size:1.1rem;line-height:2.05}
+.avail{border:1px solid var(--line);border-radius:11px;padding:17px 20px;background:rgba(216,180,122,.06);margin:28px 0 0}
+.avail .alabel{display:block;color:var(--gold);font-size:.76rem;letter-spacing:.12em;margin-bottom:7px}
+.avail p{margin:0;line-height:1.95}
+.credit{color:var(--muted);font-size:.85rem;margin:18px 0 0}
+@media (max-width:700px){
+  .booktop{grid-template-columns:1fr;gap:22px}
+  .booktop .cover{max-width:230px;margin:0 auto}
+}
