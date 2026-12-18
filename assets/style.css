@@ -173,3 +173,5 @@ a.booklink:hover h3{color:var(--gold)}
 .inquiry{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding:9px 20px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:.92rem;background:rgba(216,180,122,.06);transition:background .2s,border-color .2s,color .2s}
 .inquiry:hover{background:rgba(216,180,122,.14);border-color:var(--gold);color:var(--cream)}
 .inquiry::before{content:"☎";font-size:.95em;line-height:1}
+.inquiry2{display:inline-block;margin-top:10px;font-size:.82rem;color:var(--muted);border-bottom:1px dotted var(--line);padding-bottom:2px}
+.inquiry2:hover{color:var(--gold)}
