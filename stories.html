@@ -50,7 +50,7 @@
       <div class="filters">
         <input id="q" type="search" placeholder="ابحث باسم النص…" aria-label="ابحث باسم النص">
         <div class="chips" id="chips">
-          <button type="button" class="chip on" data-cat="all">الكل <span>57</span></button>
+          <button type="button" class="chip on" data-cat="all">الكل <span>58</span></button>
           <button type="button" class="chip" data-cat="خاطرة">خاطرة <span>25</span></button>
           <button type="button" class="chip" data-cat="قصة">قصة <span>20</span></button>
           <button type="button" class="chip" data-cat="مقال">مقال <span>12</span></button>
@@ -146,6 +146,10 @@
       <a class="card" href="story/rob-kilo-kamoun.html">
         <div class="thumb"><img src="assets/covers/c-rob-kilo-kamoun.jpg" alt="غلاف نص ربع كيلو كمون" loading="lazy"></div>
         <div class="cbody"><h3>ربع كيلو كمون</h3><p class="teaser">حين يتحوّل الحب إلى قائمة من الالتزامات، وتصبح العادات عبئًا على القلوب والجيوب.</p></div>
+      </a>
+      <a class="card wide" href="story/astnzaf.html">
+        <div class="thumb wide"><img src="assets/covers/x-astnzaf.jpg" alt="غلاف نص استنزاف" loading="lazy"></div>
+        <div class="cbody"><h3>استنزاف</h3><p class="cmeta">١٨ ديسمبر ٢٠٢٦</p><p class="teaser">يستعصي عليّ إدراكُ أهذا المستبدّ بروحي اعتلالٌ نفسيٌّ، أم إن الجسد قد استنفد طاقة الاحتمال وبلغ تخوم الإنهاك. حسبِي علمً…</p></div>
       </a>
       <a class="card" href="story/amyra-alyasmyn-wzakra-almtr.html">
         <div class="thumb"><img src="assets/covers/x-amyra-alyasmyn-wzakra-almtr.jpg" alt="غلاف نص أميرة الياسمين وذاكرة المطر" loading="lazy"></div>
@@ -294,7 +298,7 @@
 
 <script>
 (function(){
- var CAT={"amyra-alyasmyn-wzakra-almtr": "قصة", "mdyna-almtabyn": "قصة", "rob-kilo-kamoun": "قصة", "amra-ala-nfqth": "قصة", "hzyma-rwh": "قصة", "ywns-dhka-aaadt-aly-alhyaa": "قصة", "ghyahb-alshr": "قصة", "matjar-al-amniyat": "قصة", "dolab-al-ahlam": "قصة", "leila-wahida": "قصة", "moghamaraty-ila-iskandariya": "قصة", "fy-qlaa-qaytbay-byn-araqa-alhjr": "قصة", "sondouq-al-zikrayat": "قصة", "december": "قصة", "hyn-altqyt-bnfsy": "قصة", "rjl-khas-jda": "قصة", "hdyth-alashya": "قصة", "akhr-mra": "قصة", "qahwat-wada": "قصة", "syda-alhkayat": "قصة", "hal-anta-sanad": "مقال", "la-thkm-ala-alsfha-alawla": "مقال", "alalaqat-kalbywt-wlkl-dar-hkaya-trwa": "مقال", "andma-ytqms-alnfaq-rda-alsdq": "مقال", "aqniat-al-wud": "مقال", "srkha-krama": "مقال", "hyn-ysbh-alhb-amthana": "مقال", "tbyb-alrwh-alkhfy": "مقال", "kwny-ant-jaeztk": "مقال", "ant-alnsym-alzy-yayd-trtyb-alawraq": "مقال", "hkaya-byn-sfhat-alktb": "مقال", "whm-alaman": "مقال"};
+ var CAT={"astnzaf": "خاطرة", "amyra-alyasmyn-wzakra-almtr": "قصة", "mdyna-almtabyn": "قصة", "rob-kilo-kamoun": "قصة", "amra-ala-nfqth": "قصة", "hzyma-rwh": "قصة", "ywns-dhka-aaadt-aly-alhyaa": "قصة", "ghyahb-alshr": "قصة", "matjar-al-amniyat": "قصة", "dolab-al-ahlam": "قصة", "leila-wahida": "قصة", "moghamaraty-ila-iskandariya": "قصة", "fy-qlaa-qaytbay-byn-araqa-alhjr": "قصة", "sondouq-al-zikrayat": "قصة", "december": "قصة", "hyn-altqyt-bnfsy": "قصة", "rjl-khas-jda": "قصة", "hdyth-alashya": "قصة", "akhr-mra": "قصة", "qahwat-wada": "قصة", "syda-alhkayat": "قصة", "hal-anta-sanad": "مقال", "la-thkm-ala-alsfha-alawla": "مقال", "alalaqat-kalbywt-wlkl-dar-hkaya-trwa": "مقال", "andma-ytqms-alnfaq-rda-alsdq": "مقال", "aqniat-al-wud": "مقال", "srkha-krama": "مقال", "hyn-ysbh-alhb-amthana": "مقال", "tbyb-alrwh-alkhfy": "مقال", "kwny-ant-jaeztk": "مقال", "ant-alnsym-alzy-yayd-trtyb-alawraq": "مقال", "hkaya-byn-sfhat-alktb": "مقال", "whm-alaman": "مقال"};
  var cards=[].slice.call(document.querySelectorAll(".cards .card"));
  function norm(s){return (s||"").replace(/[ً-ْـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/\s+/g," ").trim();}
  cards.forEach(function(a){var m=(a.getAttribute("href")||"").match(/story\/([a-z0-9-]+)\.html/);a.dataset.cat=m?(CAT[m[1]]||"خاطرة"):"";var h=a.querySelector("h3");a.dataset.t=norm(h?h.textContent:"");});
