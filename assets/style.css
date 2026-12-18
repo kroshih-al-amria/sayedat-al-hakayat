@@ -185,15 +185,16 @@ a.booklink:hover h3{color:var(--gold)}
 
 /* ---------- زخرفة الهوية: ياسمين وفراشة من لوحات محفورة قديمة (ملك عام) ---------- */
 .hero{position:relative}
-.hero h1::before{content:"";display:block;width:64px;height:66px;margin:0 0 20px auto;background:url("orn/sprig-gold.png") no-repeat center bottom/contain;opacity:.9}
-.hero-art{position:relative}
+.hero h1::before{content:"";display:block;width:116px;height:140px;margin:0 auto 14px;background:url("orn/jasmine-sprig.png") no-repeat center bottom/contain}
 .kicker::after{content:"";display:inline-block;width:26px;height:11px;margin-inline-start:10px;vertical-align:middle;background:url("orn/fly-line.png") no-repeat center/contain;opacity:.6}
-.sec-head h2::after{content:"";display:inline-block;width:20px;height:15px;margin-inline-start:12px;vertical-align:middle;background:url("orn/flower-line.png") no-repeat center/contain;opacity:.9}
+.sec-head h2::after{content:"";display:inline-block;width:24px;height:18px;margin-inline-start:12px;vertical-align:middle;background:url("orn/blossom.png") no-repeat center/contain;opacity:.9}
+.section.alt{position:relative;overflow:hidden}
 .site-foot{position:relative}
-.site-foot .mark::before{content:"";display:block;width:56px;height:64px;margin:0 auto 12px;background:url("orn/sprig-gold.png") no-repeat center bottom/contain;opacity:.85}
+.site-foot .mark::before{content:"";display:block;width:64px;height:78px;margin:0 auto 12px;background:url("orn/jasmine-sprig.png") no-repeat center bottom/contain;opacity:.9}
 @media (max-width:600px){
-  .hero h1::before{width:52px;height:54px;margin:0 auto 16px}
+  .hero h1::before{width:88px;height:106px;margin:0 auto 10px}
   .kicker::after{width:22px;height:9px;margin-inline-start:8px;opacity:.55}
-  .sec-head h2::after{width:17px;height:13px;margin-inline-start:9px}
-  .site-foot .mark::before{width:48px;height:54px}
+    .sec-head h2::after{width:20px;height:15px;margin-inline-start:9px}
+      .site-foot .mark::before{width:52px;height:64px}
 }
+
