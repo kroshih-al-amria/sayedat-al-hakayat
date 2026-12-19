@@ -55,12 +55,12 @@
   <div class="head-inner">
     <a href="../index.html" aria-label="سيدة الحكايات"><img class="head-logo" src="../assets/logo-circle.png" alt="شرين شوقي عامر" width="44" height="44"></a>
     <a class="brand" href="../index.html">سيدة الحكايات<span>شرين عامر</span></a>
-    <nav class="nav">
+        <nav class="nav">
       <a href="../index.html">الرئيسية</a>
+      <a href="../books.html">الكتب</a>
       <a href="../stories.html" class="on">النصوص</a>
-      <a href="../index.html#books">الكتب</a>
-      <a href="../index.html#about">عني</a>
-      <a href="../index.html#links">روابطي</a>
+      <a href="../about.html">عن الكاتبة</a>
+      <a href="../links.html">روابطي</a>
     </nav>
   </div>
 </header>
@@ -97,8 +97,19 @@
     </div>
   </article>
 
+  <div class="share-row">
+    <button class="share-btn" type="button" data-title="أميرة الياسمين وذاكرة المطر">مشاركة النص</button>
+  </div>
+  <script>
+  (function(){var b=document.querySelector('.share-row .share-btn');if(!b)return;
+  b.addEventListener('click',function(){var u=location.href,t=b.getAttribute('data-title')||document.title;
+  if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});return;}
+  var done=function(){var o=b.textContent;b.textContent='تم نسخ الرابط ✓';setTimeout(function(){b.textContent=o;},1800);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,function(){window.prompt('انسخ الرابط:',u);});}
+  else{window.prompt('انسخ الرابط:',u);}});})();
+  </script>
   <section class="related">
-    <h2>نصوص قريبة</h2>
+    <h2>نصوص قد تعجبك</h2>
     <div class="cards"><a class="card" href="amra-ala-nfqth.html">
   <div class="thumb sq"><img src="../assets/covers/x-amra-ala-nfqth.jpg" alt="غلاف نص عمرة على نفقته" loading="lazy"></div>
   <div class="cbody"><h3>عمرة على نفقته</h3><p class="teaser">منذ نعومة أظفاري، وربما في سن السادسة، كان قلبي الصغير يضمر حلمًا يربو على عمري بكثير؛ حلمًا يتجاوز حدود الطفولة البسيطة…</p></div>
@@ -114,7 +125,7 @@
 <footer class="site-foot">
   <div class="mark">سيدة الحكايات | شرين عامر</div>
   <p>© ٢٠٢٦ شرين شوقي عامر — جميع الحقوق محفوظة</p>
-  <p><a href="../stories.html">كل النصوص</a> · <a href="../index.html#links">روابطي</a></p>
+  <p><a href="../stories.html">كل النصوص</a> · <a href="../links.html">روابطي</a></p>
 </footer>
 <div class="themebar" role="group" aria-label="ألوان الموقع">
   <button type="button" class="dot" data-theme="navy" style="background:#202A35" aria-label="كحلي وذهبي" aria-pressed="true"></button>
