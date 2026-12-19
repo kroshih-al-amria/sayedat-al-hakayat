@@ -150,17 +150,19 @@
   <p><a href="../stories.html">كل النصوص</a> · <a href="../links.html">روابطي</a></p>
 </footer>
 <div class="themebar" role="group" aria-label="ألوان الموقع">
-  <button type="button" class="dot" data-theme="navy" style="background:#202A35" aria-label="كحلي وذهبي" aria-pressed="true"></button>
-  <button type="button" class="dot" data-theme="pink" style="background:#F3D9E1" aria-label="وردي" aria-pressed="false"></button>
-  <button type="button" class="dot" data-theme="green" style="background:#D6E8DC" aria-label="أخضر" aria-pressed="false"></button>
+  <button type="button" class="dot" data-theme="khuta" style="background:linear-gradient(135deg,#0A100D,#7CE39A)" aria-label="الأساسي — أخضر غامق" aria-pressed="true"></button>
+  <button type="button" class="dot" data-theme="navy" style="background:#202A35" aria-label="كحلي وذهبي" aria-pressed="false"></button>
+  <button type="button" class="dot" data-theme="pink" style="background:#F3D9E1" aria-label="وردي فاتح" aria-pressed="false"></button>
   <button type="button" class="dot" data-theme="cream" style="background:#F1E8D6" aria-label="كريمي" aria-pressed="false"></button>
+  <button type="button" class="dot" data-theme="green" style="background:#D6E8DC" aria-label="أخضر فاتح" aria-pressed="false"></button>
+  <button type="button" class="dot" data-theme="glow" style="background:linear-gradient(135deg,#FF5FA2,#8A3FF0)" aria-label="بينك متوهج" aria-pressed="false"></button>
 </div>
 <script>
 (function(){var k='sdh-theme',h=document.documentElement,d=document.querySelectorAll('.themebar .dot');
-function mark(t){for(var i=0;i<d.length;i++){d[i].setAttribute('aria-pressed',(d[i].getAttribute('data-theme')||'navy')===t?'true':'false')}}
-function set(t){t=t||'navy';if(t!=='navy'){h.setAttribute('data-theme',t)}else{h.removeAttribute('data-theme')}mark(t);try{localStorage.setItem(k,t)}catch(e){}}
+function mark(t){for(var i=0;i<d.length;i++){d[i].setAttribute('aria-pressed',(d[i].getAttribute('data-theme')||'khuta')===t?'true':'false')}}
+function set(t){t=t||'khuta';if(t&&t!=='khuta'){h.setAttribute('data-theme',t)}else{h.removeAttribute('data-theme')}mark(t||'khuta');try{localStorage.setItem(k,t||'khuta')}catch(e){}}
 var s=null;try{s=localStorage.getItem(k)}catch(e){}
-if(s&&s!=='navy'){h.setAttribute('data-theme',s)}mark(s||'navy');
+if(s&&s!=='khuta'){h.setAttribute('data-theme',s)}mark(s||'khuta');
 for(var i=0;i<d.length;i++){d[i].addEventListener('click',function(){set(this.getAttribute('data-theme'))})}
 })();
 </script>
