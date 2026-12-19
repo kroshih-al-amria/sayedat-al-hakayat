@@ -33,12 +33,12 @@
   <div class="head-inner">
     <a href="index.html" aria-label="سيدة الحكايات"><img class="head-logo" src="assets/logo-circle.png" alt="شرين شوقي عامر" width="44" height="44"></a>
     <a class="brand" href="index.html">سيدة الحكايات<span>شرين عامر</span></a>
-    <nav class="nav">
+        <nav class="nav">
       <a href="index.html">الرئيسية</a>
+      <a href="books.html">الكتب</a>
       <a href="stories.html" class="on">النصوص</a>
-      <a href="index.html#books">الكتب</a>
-      <a href="index.html#about">عني</a>
-      <a href="index.html#links">روابطي</a>
+      <a href="about.html">عن الكاتبة</a>
+      <a href="links.html">روابطي</a>
     </nav>
   </div>
 </header>
@@ -51,14 +51,18 @@
         <input id="q" type="search" placeholder="ابحث باسم النص…" aria-label="ابحث باسم النص">
         <div class="chips" id="chips">
           <button type="button" class="chip on" data-cat="all">الكل <span>58</span></button>
-          <button type="button" class="chip" data-cat="خاطرة">خاطرة <span>25</span></button>
+          <button type="button" class="chip" data-cat="خاطرة">خاطرة <span>26</span></button>
           <button type="button" class="chip" data-cat="قصة">قصة <span>20</span></button>
           <button type="button" class="chip" data-cat="مقال">مقال <span>12</span></button>
         </div>
-        <p class="catnav">أو تصفح بالتصنيف: <a href="../category/khatera.html">خاطرة</a> · <a href="../category/qissa.html">قصة</a> · <a href="../category/maqal.html">مقال</a></p>
+        <p class="catnav">أو تصفح بالتصنيف: <a href="category/khatera.html">خاطرة</a> · <a href="category/qissa.html">قصة</a> · <a href="category/maqal.html">مقال</a></p>
         <p class="noresults" id="nores" hidden>ما فيش نص بالاسم ده.</p>
       </div>
       <div class="cards">
+      <a class="card" href="story/astnzaf.html">
+        <div class="thumb wide"><img src="assets/covers/x-astnzaf.jpg" alt="غلاف نص استنزاف" loading="lazy"></div>
+        <div class="cbody"><h3>استنزاف</h3><p class="teaser">يستعصي عليّ إدراكُ أهذا المستبدّ بروحي اعتلالٌ نفسيٌّ، أم إن الجسد قد استنفد طاقة الاحتمال وبلغ تخوم الإنهاك. حسبِي علمً…</p></div>
+      </a>
       <a class="card" href="story/ommy-wa-aby.html">
         <div class="thumb sq"><img src="assets/covers/c-ommy-wa-aby.jpg?v=2" alt="غلاف نص أمي وأبي" loading="lazy"></div>
         <div class="cbody"><h3>أمي وأبي</h3><p class="teaser">كم تمنيتُ لو كان أبي وأمي معي اليوم، ليشهدا هذه الفرحة ويذوقا طعم الفخر بابتهاجِ ابنتِهما.</p></div>
@@ -313,7 +317,7 @@
 <footer class="site-foot">
   <div class="mark">سيدة الحكايات | شرين عامر</div>
   <p>© ٢٠٢٦ شرين شوقي عامر — جميع الحقوق محفوظة</p>
-  <p><a href="stories.html">كل النصوص</a> · <a href="index.html#links">روابطي</a></p>
+  <p><a href="stories.html">كل النصوص</a> · <a href="links.html">روابطي</a></p>
 </footer>
 <div class="themebar" role="group" aria-label="ألوان الموقع">
   <button type="button" class="dot" data-theme="navy" style="background:#202A35" aria-label="كحلي وذهبي" aria-pressed="true"></button>
