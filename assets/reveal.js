@@ -17,3 +17,24 @@
     els.forEach(function(el){io.observe(el)});
   }catch(err){}
 })();
+
+/* شريط الألوان: يختفي وهو نازل، ويظهر لما يقف أو يطلع لفوق */
+(function(){
+  try{
+    var bar=document.querySelector('.themebar'); if(!bar) return;
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var isStory=location.pathname.indexOf('/story/')>-1;
+    var last=window.pageYOffset||document.documentElement.scrollTop, down=0, hidden=false, t=null;
+    function hide(){ if(hidden)return; hidden=true; bar.style.transform='translateY(170%)'; bar.style.opacity='0'; bar.style.pointerEvents='none'; }
+    function show(){ if(!hidden)return; hidden=false; bar.style.transform=''; bar.style.opacity=''; bar.style.pointerEvents=''; }
+    if(reduce) return;
+    window.addEventListener('scroll',function(){
+      var y=window.pageYOffset||document.documentElement.scrollTop;
+      if(y>last+3){ down+=Math.abs(y-last); if(down>36) hide(); }
+      else if(y<last-3){ down=0; show(); }
+      last=y;
+      clearTimeout(t);
+      if(!isStory){ t=setTimeout(show,650); }
+    },{passive:true});
+  }catch(e){}
+})();
