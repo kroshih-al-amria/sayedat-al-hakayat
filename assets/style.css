@@ -710,7 +710,7 @@ html:not([data-theme]) .article .bookbody,html:not([data-theme]) .article p{posi
 @media (max-width:430px){.themefab{width:40px;height:40px;inset-inline-start:10px}.themefab svg{width:20px;height:20px}.themepanel{inset-inline-start:10px;width:186px;bottom:calc(62px + env(safe-area-inset-bottom,0px))}}
 
 /* ============ نسخة خطة: نفس التركيبة لكل الألوان ============ */
-html:not([data-theme]){
+html[data-theme="khuta"]{
   --acc:#A8E85C;--acc2:#8FD141;--acc-ink:#0B1408;--acc-txt:#4E7A1F;--acc-bg:rgba(168,232,92,.16);
   --hero-tint:rgba(155,226,79,.40);--hero-tint2:rgba(168,232,92,.18);--card-glow:rgba(168,232,92,.20);
   --soft:#F3F8EF;--softline:#E4EDDD;
@@ -815,7 +815,7 @@ html[data-theme="green"]{
   --hero-sub:var(--acc);--hero-kicker:var(--acc);
   --panel-shadow:0 12px 34px rgba(16,26,18,.07);
 }
-html[data-theme="glow"]{
+html:not([data-theme]),html[data-theme="glow"]{
   --acc:#FF5FA2;--acc2:#B14CF0;--acc-ink:#22001A;--acc-txt:#B01F63;--acc-bg:rgba(255,95,162,.18);
   --hero-tint:rgba(255,95,162,.40);--hero-tint2:rgba(177,76,240,.22);--card-glow:rgba(255,95,162,.20);
   --soft:#FBF0FA;--softline:#F0D8EE;
