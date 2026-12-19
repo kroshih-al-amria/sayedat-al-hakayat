@@ -555,3 +555,16 @@ a.booklink:hover h3{color:var(--gold)}
 [data-theme="pink"] .bmore,[data-theme="pink"] .more,[data-theme="pink"] .sec-head .more{color:#B77C94}
 [data-theme="pink"] .bstate{color:#B77C94;border-color:rgba(183,124,148,.62)}
 [data-theme="pink"] .bkind,[data-theme="pink"] .bpage .bkind,[data-theme="pink"] .bpub-h,[data-theme="pink"] .bhow-h,[data-theme="pink"] .bstat-n{color:#A2607C}
+
+/* ============ حركة هادية: ظهور عند التمرير + تبديل ألوان ناعم ============ */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s cubic-bezier(.22,.61,.36,1)}
+.rv-in{opacity:1;transform:none}
+html,body,.site-head,.site-foot,.article,.card,.bcard,.sum-card,.themebar,.bcta,.inquiry,.bstate,.bpub,.bhow,.bhook,.chip{transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease}
+@media (hover:none),(pointer:coarse){
+  .bcard:hover{transform:none;box-shadow:none}
+  .card:hover{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  *{animation:none!important;scroll-behavior:auto!important}
+}
