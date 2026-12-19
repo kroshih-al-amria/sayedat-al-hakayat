@@ -25,12 +25,13 @@
     var old=document.querySelector('.themebar');
     var THEMES=[['khuta','الأساسي','linear-gradient(135deg,#0A100D,#7CE39A)'],['navy','كحلي','#202A35'],['pink','وردي','#F3D9E1'],['cream','كريمي','#F1E8D6'],['green','أخضر','#D6E8DC'],['glow','بينك متوهج','linear-gradient(135deg,#FF5FA2,#8A3FF0)']];
     var key='sdh-theme';
-    function cur(){ try{ return localStorage.getItem(key)||'khuta'; }catch(e){ return 'khuta'; } }
+    function cur(){ try{ return localStorage.getItem(key)||'glow'; }catch(e){ return 'glow'; } }
     function apply(t){
       var h=document.documentElement;
-      if(t&&t!=='khuta'){ h.setAttribute('data-theme',t); } else { h.removeAttribute('data-theme'); }
-      try{ localStorage.setItem(key,t||'khuta'); }catch(e){}
-      [].forEach.call(panel.querySelectorAll('button[data-t]'),function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-t')===(t||'khuta')?'true':'false'); });
+      t=t||'glow';
+      if(t!=='glow'){ h.setAttribute('data-theme',t); } else { h.removeAttribute('data-theme'); }
+      try{ localStorage.setItem(key,t); }catch(e){}
+      [].forEach.call(panel.querySelectorAll('button[data-t]'),function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-t')===t?'true':'false'); });
     }
     if(old) old.parentNode.removeChild(old);
     var fab=document.createElement('button');
