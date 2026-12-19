@@ -680,3 +680,4 @@ html:not([data-theme]) .article{background:rgba(9,15,12,.82);box-shadow:0 18px 5
 html:not([data-theme]) .article .bookbody,html:not([data-theme]) .article p{position:relative}
 [data-theme="navy"] .article{background:rgba(16,23,30,.72)}
 [data-theme="glow"] .article{background:rgba(12,9,18,.80)}
+.themebar{transition:transform .3s ease,opacity .3s ease}
