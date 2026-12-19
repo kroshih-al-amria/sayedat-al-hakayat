@@ -324,14 +324,14 @@ a.booklink:hover h3{color:var(--gold)}
   --panel:rgba(255,255,255,.94);--panel-border:rgba(201,133,157,.26);--panel-shadow:0 16px 40px rgba(120,80,95,.12);
   --hero-panel:rgba(255,255,255,.92);--hero-sub:#A9647C;--hero-kicker:#A9647C;}
 [data-theme="green"]{
-  --navy:#E4EDE5;--navy-deep:#D2E1D5;--cream:#31452F;--text:#2E4033;--muted:#556B58;
+  --navy:#DCE8DE;--navy-deep:#C9DBCE;--cream:#31452F;--text:#2E4033;--muted:#556B58;
   --gold:#7E6231;--gold-deep:#654E26;--line:rgba(101,78,38,.34);--line-soft:rgba(101,78,38,.18);
-  --head-bg:#D2E1D5;--alt-bg:rgba(210,225,213,.7);--card-bg:#fff;--card-bg2:#FBFDFB;
-  --thumb-bg:#CFE2D3;--input-bg:#fff;--nav-a:#41563F;--lead-a:#37493A;--link-a:#2E4033;--chip-on:#fff;
+  --head-bg:#C9DBCE;--alt-bg:rgba(201,219,206,.75);--card-bg:#fff;--card-bg2:#FBFDFB;
+  --thumb-bg:#C7DCCB;--input-bg:#fff;--nav-a:#41563F;--lead-a:#37493A;--link-a:#2E4033;--chip-on:#fff;
   --plate-a:#DCEBDE;--plate-b:#CFE1D3;--glow:0;
-  --bg-veil:rgba(228,237,229,.90);--hero-veil-a:rgba(228,237,229,.58);--hero-veil-b:rgba(228,237,229,.70);--bio-a:#2E4033;--about-bg:transparent;
-  --panel:rgba(255,255,255,.95);--panel-border:rgba(101,78,38,.22);--panel-shadow:0 16px 40px rgba(30,60,45,.12);
-  --hero-panel:rgba(255,255,255,.93);--hero-sub:#6B4A22;--hero-kicker:#6B4A22;}
+  --bg-veil:rgba(220,232,222,.92);--hero-veil-a:rgba(220,232,222,.60);--hero-veil-b:rgba(220,232,222,.72);--bio-a:#2E4033;--about-bg:transparent;
+  --panel:rgba(238,246,240,.96);--panel-border:rgba(101,78,38,.24);--panel-shadow:0 16px 40px rgba(30,60,45,.14);
+  --hero-panel:rgba(240,247,241,.95);--hero-sub:#6B4A22;--hero-kicker:#6B4A22;}
 [data-theme="cream"]{
   --navy:#FFFBF4;--navy-deep:#F3EADB;--cream:#5A4F45;--text:#463D35;--muted:#8A8074;
   --gold:#A87E45;--gold-deep:#8A6535;--line:rgba(168,126,69,.34);--line-soft:rgba(168,126,69,.18);
@@ -454,9 +454,10 @@ a.booklink:hover h3{color:var(--gold)}
   .bcta{width:100%}
   .binquiry{justify-content:center}
   .bookgrid{grid-template-columns:1fr;gap:14px}
-  .bcard{flex-direction:row;align-items:stretch}
-  .bcard .bcover{width:40%;flex:0 0 40%;aspect-ratio:auto}
-  .bcard .bcover img{height:100%;object-fit:cover}
+  .bcard{flex-direction:row;align-items:flex-start}
+  .bcard .bcover{width:38%;flex:0 0 38%;aspect-ratio:2/3;align-self:flex-start}
+  .bcard .bcover img{width:100%;height:100%;object-fit:cover}
+  .bcard .bbody{min-width:0}
   .bcard .bbody{padding:14px 16px 16px}
   .bcard h3{font-size:1.02rem}
   .sums{grid-template-columns:1fr}
