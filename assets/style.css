@@ -962,3 +962,14 @@ html[data-theme] h1,html[data-theme] h2,html[data-theme] h3,html[data-theme] h4{
 html[data-theme] .section,.section>.wrap{background-image:none}
 @media (max-width:430px){html:not([data-theme]) .nav{gap:8px}html:not([data-theme]) .nav a{font-size:.84rem}html:not([data-theme]) .head-inner{gap:9px;padding:8px 12px}html:not([data-theme]) .head-logo{width:36px;height:36px}}
 @media (max-width:430px){html[data-theme] .nav{gap:8px}html[data-theme] .nav a{font-size:.84rem}html[data-theme] .head-inner{gap:9px;padding:8px 12px}html[data-theme] .head-logo{width:36px;height:36px}}
+
+/* ===== زر واتساب للطلب على صفحات الكتب — ديسمبر ٢٠٢٦ ===== */
+.bactions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:16px 0 0}
+.bactions .bcta{margin-top:0}
+.bwa{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#0E7C41;color:#fff;border-radius:999px;padding:10px 22px;font-size:.96rem;font-weight:700;line-height:1.6;box-shadow:0 10px 24px rgba(14,124,65,.28);transition:background .2s,transform .2s,box-shadow .2s}
+.bwa:hover,.bwa:focus-visible{background:#0A6133;color:#fff;transform:translateY(-1px);box-shadow:0 14px 28px rgba(14,124,65,.34)}
+.bwa svg{width:18px;height:18px;flex:0 0 auto;fill:currentColor}
+@media (max-width:700px){
+  .bactions{flex-direction:column;align-items:stretch}
+  .bwa{width:100%}
+}
